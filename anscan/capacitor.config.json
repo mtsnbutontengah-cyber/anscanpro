@@ -1,0 +1,8 @@
+{
+  "appId": "id.anscan.pro",
+  "appName": "Anscan Pro",
+  "webDir": "www",
+  "backgroundColor": "#020617",
+  "server": { "androidScheme": "https" },
+  "android": { "adjustMarginsForEdgeToEdge": "auto", "allowMixedContent": false }
+}
